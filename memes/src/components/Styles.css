@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+h1>img{
+    width: 5%;
+    background-size: cover;
+}
+header{
+    width: 50%;
+    height: 20vh;
+    border: 2px solid black;
+     background-image: linear-gradient(orange,white,green);
+     align-items: center;
+     justify-content: center;
+     display: flex;
+     margin-left: auto;
+     margin-right: auto;
+    
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.contain>img{
+    width: 50%;
+}
+.contain{
+    display: flex;
+    border: 2px solid black;
+    padding: 2%;
+    background-image: linear-gradient(rgb(132, 160, 180),green,yellow);
+    width: 50%;
+    font-size: 2.5rem;
+    margin-left: auto;
+    margin-right:auto;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5%;
+    
+
+}
+
+input{
+    width: 100%;
+    height:5vh;
+    border: 1px solid black;
+    border-radius: 3px;
+    
+}
+.all{
+    display: flex;
+    gap: 2rem;
+    text-align: center;
+    padding: 5%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+button{
+    display: flex;
+    background-color: rgb(113, 196, 223);
+    justify-content: center;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    width: 20%;
+    height: 7vh;
+    cursor: pointer;
+     
+}
+
+.top, .bot {
+  font-weight: bold;
+  text-align: center;
+  width: 80%;             
+  word-wrap: break-word;  
+  
+
+}
+
